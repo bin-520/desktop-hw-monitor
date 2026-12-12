@@ -1,0 +1,7 @@
+# 传感器读取：pythonnet 提供 clr，用来加载 LibreHardwareMonitorLib.dll
+pythonnet>=3.0.3
+# 内存 / CPU 使用率，以及进程枚举（优化内存功能）
+psutil>=5.9.0
+
+# tkinter 属于 Python 标准库，Windows 官方安装包自带，无需 pip 安装
+# 注意：需要 64 位 Python，且 tkinter 可用（精简版 Python 常被裁掉）

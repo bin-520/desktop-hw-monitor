@@ -1,0 +1,24 @@
+# 运行时 / 打包产物
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+build/
+build_*/
+dist/
+dist_*/
+*.egg-info/
+
+# 程序运行时生成
+hwmon.cfg.json
+*.sys
+*.log
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
